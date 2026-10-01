@@ -1,0 +1,10 @@
+<form method="post">
+    <!-- Token que indetifica o fornulario quando chega no back-end - Ele garante que os dados enviados por esse formularios seja realmente do formulario que o usuario abriu -->
+    {% csrf_token %} 
+    Você tem certeza que quer excluir o funcionário <b>{{ funcionario.nome }}</b>?
+    <br><br>
+    <button type="button">
+        <a href="{% url 'website:lista_funcionarios' %}">Cancelar</a>
+    </button>
+    <button>Excluir</button>
+</form>
