@@ -1,0 +1,1 @@
+"""Aplicativo Django com os recursos e endpoints da Central da Estampa."""

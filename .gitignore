@@ -1,0 +1,14 @@
+# Ambiente virtual e cache Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Banco de dados local e variáveis de ambiente
+db.sqlite3
+.env
+
+# Arquivos de backup
+*_backup.py
+serializers_backup.py
+views_backup.py

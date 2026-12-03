@@ -1,0 +1,27 @@
+asgiref==3.13.0
+Django==6.1.2
+django-cors-headers==4.9.0
+djangorestframework==3.18.3
+sqlparse==0.6.1
+tzdata==2026.6
+
+# Configura o banco de dados a partir da variável DATABASE_URL.
+dj-database-url==3.1.2
+
+# Gera a documentação OpenAPI e as interfaces Swagger e Redoc.
+drf-spectacular==0.30.0
+
+# Executa a aplicação Django em produção.
+gunicorn==27.0.1
+
+# Driver utilizado para conectar ao PostgreSQL.
+psycopg[binary]==3.3.9
+
+# Gerencia os arquivos estáticos em produção.
+whitenoise==6.12.0
+
+# Permite trabalhar com imagens nos campos ImageField.
+Pillow
+
+cloudinary
+django-cloudinary-storage

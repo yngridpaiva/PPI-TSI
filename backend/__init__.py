@@ -1,0 +1,1 @@
+"""Pacote que reúne as configurações e os pontos de entrada do projeto Django."""

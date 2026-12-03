@@ -1,0 +1,1 @@
+"""Pacote que reúne as migrações do banco de dados do aplicativo website."""
